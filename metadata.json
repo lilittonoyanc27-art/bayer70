@@ -1,0 +1,6 @@
+{
+  "name": "Spanish-Armenian Dictionary",
+  "description": "An interactive dictionary and vocabulary guessing game for learning Spanish from Armenian",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
